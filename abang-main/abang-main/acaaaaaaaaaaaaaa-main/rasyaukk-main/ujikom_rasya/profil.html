@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./vendor/bs/bs.min.css">
+  <title>Website Resmi SMKN 4 Tasikmalaya</title>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+
+        <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary my-4 shadow-lg rounded-3"
+     style="border: 1px solid #2F4F4F; border-bottom: 4px solid #2F4F4F;">
+  <div class="container">
+    <img src="https://upload.wikimedia.org/wikipedia/id/9/9e/Logo_SMK_Negeri_4_Tasikmalaya.png" 
+          alt="logo" 
+          width="30" 
+          height="30" 
+          class="d-inline-block align-text-top">
+    <a class="navbar-brand ms-2 fw-bold" href="#">SMKN 4 Tasikmalaya</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-animate">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profil.html">Profil Sekolah</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ekskul.html">Ekstrakurikuler</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="galeri.html">Galeri</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="berita.html">Berita</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ANIMASI CSS -->
+<style>
+.navbar {
+  background-color: #F9FAFB !important; 
+}
+
+.navbar .nav-link {
+  position: relative;
+  color: #333;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.4s ease, transform 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #E0C97F !important; 
+  transform: translateY(-2px);
+}
+
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #E0C97F;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+.nav-animate .nav-item {
+  animation: fadeSlide 0.6s ease both;
+}
+.nav-animate .nav-item:nth-child(1) { animation-delay: 0.1s; }
+.nav-animate .nav-item:nth-child(2) { animation-delay: 0.2s; }
+.nav-animate .nav-item:nth-child(3) { animation-delay: 0.3s; }
+.nav-animate .nav-item:nth-child(4) { animation-delay: 0.4s; }
+.nav-animate .nav-item:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+<!-- TUTUP ANIMASI CSS -->
+
+  <!-- Sejarah KEPALA SEKOLAH -->
+<div class="container my-5">
+  <div class="card shadow-sm border-0">
+    
+    <!-- Header Sejarah -->
+     <div class="card-header bg-primary-subtle text-center">
+      <h2 class="mb-0 fw-bold">Sejarah Sekolah</h2>
+    </div>
+
+    <div class="row g-0 align-items-center">
+
+  <!-- FOTO KEPALA SEKOLAH -->
+<div class="col-md-4 text-center p-3">
+  <div class="rounded shadow-sm d-inline-block" 
+        style="background-color: #ffffff; padding: 10px 10px 5px 10px; display: inline-block;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0uMcqfd4v0D6S1j59l5aQP5WJ6U9G5EL6-Q&s" 
+          class="img-fluid rounded" 
+          alt="Foto Kepala Sekolah" 
+          style="max-height: 250px; object-fit: cover; margin-bottom: 0;">
+  </div>
+</div>
+<!-- TUTUP -->
+
+      <!-- TEKS -->
+      <div class="col-md-8">
+        <div class="card-body">
+          <p class="card-text text-justify" style="line-height: 1.7;">
+            <b>Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya. 
+            <br><br>
+           Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. 
+            <br><br>
+            Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut. Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012.
+            <br><br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- TUTUP -->
+
+    <!-- VISI -->
+<div class="container my-5">
+  <div class="card shadow-sm border-0">
+    <!-- HEADER VISI -->
+     <div class="card-header bg-primary-subtle text-center">
+      <h2 class="mb-0 fw-bold">Visi</h2>
+    </div>
+    <!-- ISI VISI-->
+    <div class="card-body text-center">
+      <p class="card-text fs-5">
+        <b>TERWUJUDNYA LULUSAN YANG CERDAS, AKTIF, KOMPETITIF, ADAPTIF, DAN PRODUKTIF BERLANDASKAN IMAN DAN TAKWA (CAKAP BERIMTAK)</b>
+      </p>
+    </div>
+  </div>
+</div>
+<!-- TUTUP VISI -->
+
+<!-- MISI -->
+<div class="container my-5">
+  <div class="card shadow-sm border-0">
+    <!-- HEADER MISI -->
+     <div class="card-header bg-primary-subtle text-center">
+      <h2 class="mb-0 fw-bold">Misi</h2>
+    </div>
+    <!-- ISI MISI -->
+    <div class="card-body">
+      <ol class="text-start fs-5" style="line-height: 1.8;">
+        <li>Menyiapkan Sumber Daya Manusia yang cerdas dan kompeten baik hardskill maupun softskill.</li>
+        <li>Meningkatkan dan mengembangkan aktifitas serta kreatifitas seluruh warga sekolah dalam berbagai kegiatan positif.</li>
+        <li>Mewujudkan manajemen pengelolaan yang efektif, efisien, transparan, akuntabel, dan layanan prima.</li>
+        <li>Menumbuhkan dan mengembangkan potensi dan kemampuan Sumber Daya Manusia yang berdaya saing tinggi melalui berbagai kegiatan akademik maupun non akademik.</li>
+        <li>Menyelenggarakan berbagai program kegiatan dalam upaya meningkatkan Sumber Daya Manusia yang mampu menyesuaikan dengan perkembangan.</li>
+        <li>Mengembangkan sarana prasarana dan lingkungan sekolah yang menyenangkan sebagai wadah menumbuhkembangkan daya kreasi dan inovasi untuk menghasilkan produk teknologi tepat guna.</li>
+        <li>Membangun jiwa wirausaha yang handal melalui pembelajaran Teaching Factory (TEFA) dan Kelas Industri.</li>
+        <li>Menjalin dan mengembangkan kemitraan dengan Industri dan Dunia Kerja (IDUKA) serta lembaga lainnya yang relevan.</li>
+        <li>Menanamkan dan membudayakan sikap dan perilaku yang baik pada aktivitas di sekolah maupun dalam kehidupan sehari-hari.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+<!-- TUTUP MISI -->
+
+<!-- SECTION IDENTITAS -->
+<div class="container my-5">
+  <div class="card shadow">
+    <div class="card-header bg-primary-subtle text-center">
+      <h4 class="mb-0">Identitas Sekolah Menengah Kejuruan Negeri 4 Tasikmalaya</h4>
+    </div>
+    <div class="card-body">
+      <table class="table table-bordered">
+        <tbody>
+          <tr>
+            <th style="width: 250px;">a. Nama Sekolah</th>
+            <td>: SMK Negeri 4 Tasikmalaya</td>
+          </tr>
+          <tr>
+            <th>b. NPSN</th>
+            <td>: 20276063</td>
+          </tr>
+          <tr>
+            <th>c. Nomor Statistik Sekolah</th>
+            <td>: 401327810004</td>
+          </tr>
+          <tr>
+            <th>d. Alamat</th>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Jalan</td>
+            <td>: Jl Depok RT 02 RW 05</td>
+          </tr>
+          <tr>
+            <td>Kelurahan</td>
+            <td>: Sukamenak</td>
+          </tr>
+          <tr>
+            <td>Kecamatan</td>
+            <td>: Purbaratu</td>
+          </tr>
+          <tr>
+            <td>Kota</td>
+            <td>: Tasikmalaya</td>
+          </tr>
+          <tr>
+            <td>Provinsi</td>
+            <td>: Jawa Barat</td>
+          </tr>
+          <tr>
+            <td>Telp / Faks</td>
+            <td>: (0265) 7528981</td>
+          </tr>
+          <tr>
+            <td>Website</td>
+            <td>: www.smkn4-tsm.sch.id</td>
+          </tr>
+          <tr>
+            <td>E-Mail</td>
+            <td>: info@smkn4-tsm.sch.id</td>
+          </tr>
+          <tr>
+            <th>e. Pendirian</th>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Tahun Berdiri/Beroperasi</td>
+            <td>: 2010</td>
+          </tr>
+          <tr>
+            <td>Nomor SK Pendirian</td>
+            <td>: 420/9/SK-BPPT/2012</td>
+          </tr>
+          <tr>
+            <td>Tanggal</td>
+            <td>: 06 Februari 2012</td>
+          </tr>
+          <tr>
+            <th>f. Lahan/Bangunan</th>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Kepemilikan</td>
+            <td>: Pemerintah Daerah</td>
+          </tr>
+          <tr>
+            <td>Status Tanah</td>
+            <td>: Sertifikat Hak Milik</td>
+          </tr>
+          <tr>
+            <td>Luas Tanah</td>
+            <td>: 13.229 m²</td>
+          </tr>
+          <tr>
+            <td>Status Bangunan</td>
+            <td>: Milik Pemerintah</td>
+          </tr>
+          <tr>
+            <td>Luas Bangunan</td>
+            <td>: 2400 m²</td>
+          </tr>
+          <tr>
+            <td>Nomor Rekening</td>
+            <td>: 010001001048306</td>
+          </tr>
+          <tr>
+            <td>Nama Bank</td>
+            <td>: BRI Cabang Tasikmalaya</td>
+          </tr>
+          <tr>
+            <th>g. Akreditasi</th>
+            <td></td>
+          </tr>
+          <tr>
+            <td>No Sertifikat</td>
+            <td>: 782/BAN-S/M/SK/2019</td>
+          </tr>
+          <tr>
+            <td>Oleh</td>
+            <td>: BAN-S/M</td>
+          </tr>
+          <tr>
+            <td>Berlaku Sampai</td>
+            <td>: 17 September 2024</td>
+          </tr>
+          <tr>
+            <td>Nilai</td>
+           <td>
+ :  <b>A (UNGGUL)</b> dengan Nilai <b>92</b><br>
+  Nilai Satuan Pendidikan : <b>92</b><br>
+  Prog. Keahlian Teknik Otomotif : <b>91</b><br>
+  Prog. Keahlian Teknik Komputer dan Informatika : <b>92</b><br>
+</td>
+          </tr>
+          <tr>
+            <th>h. Kepala Sekolah</th>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Nama</td>
+            <td>: Kurniawan, S.Pd, M.Pd.</td>
+          </tr>
+          <tr>
+            <td>NIP</td>
+            <td>: 19720809 199702 1 002</td>
+          </tr>
+          <tr>
+            <td>Pangkat/Golongan</td>
+            <td>: Pembina IV/b</td>
+          </tr>
+          <tr>
+            <td>Nomor SK</td>
+            <td>: 821.2/Kep.373-BKD/2020</td>
+          </tr>
+          <tr>
+            <td>Tanggal</td>
+            <td>: 10 Juli 2020</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<!-- TUTUP IDENTITAS -->
+
+<!-- ====== FOOTER SMKN 4 Tasikmalaya ====== -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Alamat Sekolah -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Alamat Sekolah</h5>
+        <address class="mb-2">
+          SMK Negeri 4 Tasikmalaya<br>
+          Jl. Depok, Sukamenak,<br>
+          Purbaratu, Kota Tasikmalaya,<br>
+          Jawa Barat 46196<br>
+          <abbr title="Telepon">Tel:</abbr> (0265) 123456
+        </address>
+        <a href="https://www.google.com/maps/search/?api=1&query=SMKN+4+Tasikmalaya"
+            target="_blank" rel="noopener"
+            class="btn btn-sm btn-outline-light">
+          Lihat di Google Maps
+        </a>
+      </div>
+
+      <!-- Peta Google Maps -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Lokasi Kami</h5>
+        <div class="ratio ratio-4x3">
+          <iframe
+            src="https://www.google.com/maps?q=SMKN%204%20Tasikmalaya&output=embed"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- SNS (Social Media) -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Ikuti Kami</h5>
+        <ul class="list-unstyled d-flex gap-3">
+          <li><a href="https://facebook.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-facebook fs-4"></i>
+          </a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-instagram fs-4"></i>
+          </a></li>
+          <li><a href="https://twitter.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-twitter fs-4"></i>
+          </a></li>
+          <li><a href="https://youtube.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-youtube fs-4"></i>
+          </a></li>
+        </ul>
+      </div>
+
+      <!-- Link Eksternal -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Tautan Eksternal</h5>
+        <ul class="list-unstyled">
+          <li><a href="https://smkn4-tsm.sch.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Website Resmi</a></li>
+          <li><a href="https://www.kemdikbud.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Kemdikbud</a></li>
+          <li><a href="https://disdik.jabarprov.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Disdik Jawa Barat</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Copyright -->
+    <div class="text-center">
+      <small>&copy; 2025 SMKN 4 Tasikmalaya. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons untuk ikon SNS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+              </div>
+
+                </h2>
+            </div>
+          </div>
+    </div>
+</body>
+</html>
+</body>
+</html>

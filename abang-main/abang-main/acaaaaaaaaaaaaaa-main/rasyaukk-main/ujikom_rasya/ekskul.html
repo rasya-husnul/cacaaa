@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./vendor/bs/bs.min.css">
+  <title>Website Resmi SMKN 4 Tasikmalaya</title>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+
+         <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary my-4 shadow-lg rounded-3"
+     style="border: 1px solid #2F4F4F; border-bottom: 4px solid #2F4F4F;">
+  <div class="container">
+    <img src="https://upload.wikimedia.org/wikipedia/id/9/9e/Logo_SMK_Negeri_4_Tasikmalaya.png" 
+          alt="logo" 
+          width="30" 
+          height="30" 
+          class="d-inline-block align-text-top">
+    <a class="navbar-brand ms-2 fw-bold" href="#">SMKN 4 Tasikmalaya</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-animate">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profil.html">Profil Sekolah</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ekskul.html">Ekstrakurikuler</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="galeri.html">Galeri</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="berita.html">Berita</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ANIMASI CSS -->
+<style>
+/* Tampilan umum navbar */
+.navbar {
+  background-color: #F9FAFB !important; /* warna dasar lembut */
+}
+
+/* Teks navbar */
+.navbar .nav-link {
+  position: relative;
+  color: #333;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.4s ease, transform 0.3s ease;
+}
+
+/* Warna hover kalem: keemasan lembut */
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #E0C97F !important; /* warna emas pastel lembut */
+  transform: translateY(-2px);
+}
+
+/* Garis bawah lembut */
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #E0C97F;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Animasi muncul */
+.nav-animate .nav-item {
+  animation: fadeSlide 0.6s ease both;
+}
+.nav-animate .nav-item:nth-child(1) { animation-delay: 0.1s; }
+.nav-animate .nav-item:nth-child(2) { animation-delay: 0.2s; }
+.nav-animate .nav-item:nth-child(3) { animation-delay: 0.3s; }
+.nav-animate .nav-item:nth-child(4) { animation-delay: 0.4s; }
+.nav-animate .nav-item:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+<!-- TUTUP ANIMASI CSS -->
+
+    <!-- SECTION EKSTRAKULIKULER -->
+<div class="row my-5">
+  <div class="col-12 text-center mb-4">
+    <h2>EKSTRAKULIKULER</h2>
+  </div>
+  <div class="row justify-content-center">
+    
+    <!-- CARD TEMPLATE -->
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/pks.Dq5fCjv5.png" alt="PKS">
+        </div>
+        <div class="card-body py-2">PKS</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/pd.BOb73STp.jpg" alt="PERISAI DIRI">
+        </div>
+        <div class="card-body py-2">PERISAI DIRI</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/pramuka._o46wF_H.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">PRAMUKA</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/pmr.DcEPzLrL.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">PMR</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/osis.BxfLHll2.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">SENI</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/plh.CiRRajfk.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">PLH</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/englishclub.B6WEchF5.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">ENGLISH CLUB</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/futsal.CyJOdm1z.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">FUTSAL</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/basket.BWLdsiHC.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">BASKET</div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/sepakbola.B13aM3Fk.jpeg" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">SEPAK BOLA</div>
+      </div>
+    </div>
+
+  <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/bulutangkis.BNw_YZPx.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">BULU TANGKIS</div>
+      </div>
+    </div>
+
+      <div class="col-6 col-md-4 col-lg-3 mb-4">
+      <div class="card ekskul-card h-100 text-center">
+        <div class="card-header p-0">
+          <img class="img-fluid rounded-top" src="https://smkn4tsm-frida.vercel.app/_nuxt/irma.DWG1-rKq.png" alt="PASKIBRA">
+        </div>
+        <div class="card-body py-2">IRMA</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- TUTUP SECTION EKSTRAKULIKULER -->
+
+<style>
+  .ekskul-card {
+    font-size: 14px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .ekskul-card img {
+    height: 150px;
+    object-fit: cover;
+  }
+  .ekskul-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  }
+</style>
+
+  </div>
+</div>
+<!-- TUTUP SECTION EKSTRAKULIKULER -->
+
+<!-- MODAL -->
+<div id="ekskulModal" class="ekskul-modal">
+  <span class="close">&times;</span>
+  <img class="modal-content-zoom" id="ekskulImg">
+  <div id="ekskulCaption"></div>
+</div>
+
+<style>
+  /* Card animasi */
+  .ekskul-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .ekskul-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+  }
+
+  /* Modal */
+  .ekskul-modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1050; 
+    padding-top: 100px; 
+    left: 0; top: 0; 
+    width: 100%; height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.8);
+  }
+
+  .modal-content-zoom {
+    margin: auto; 
+    display: block; 
+    max-width: 70%; 
+    border-radius: 10px;
+    animation: zoomIn 0.5s;
+  }
+
+  @keyframes zoomIn {
+    from {transform: scale(0.7); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+  }
+
+  #ekskulCaption {
+    margin: 15px auto; 
+    text-align: center; 
+    color: #fff; 
+    font-size: 18px;
+  }
+
+  .close {
+    position: absolute; 
+    top: 20px; 
+    right: 35px; 
+    color: #fff; 
+    font-size: 40px; 
+    font-weight: bold; 
+    cursor: pointer;
+  }
+  .close:hover { color: red; }
+</style>
+
+<script>
+  // Ambil elemen modal
+  var modal = document.getElementById("ekskulModal");
+  var modalImg = document.getElementById("ekskulImg");
+  var captionText = document.getElementById("ekskulCaption");
+  var span = document.getElementsByClassName("close")[0];
+
+  // Tambah event click ke semua card
+  document.querySelectorAll(".ekskul-card").forEach(card => {
+    card.addEventListener("click", function() {
+      var img = card.querySelector("img");
+      var text = card.querySelector(".card-body").innerText;
+
+      modal.style.display = "block";
+      modalImg.src = img.src;
+      captionText.innerHTML = text;
+    });
+  });
+
+  // Close modal
+  span.onclick = function() {
+    modal.style.display = "none";
+  }
+
+  // Tutup modal kalau klik luar gambar
+  window.onclick = function(event) {
+    if (event.target == modal) {
+      modal.style.display = "none";
+    }
+  }
+</script>
+
+
+  <!--Footer-->
+    <footer class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+  
+      <!-- Alamat Sekolah -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Alamat Sekolah</h5>
+          <address class="mb-2">
+            SMK Negeri 4 Tasikmalaya<br>
+            Jl. Depok, Sukamenak,<br>
+            Purbaratu, Kota Tasikmalaya,<br>
+            Jawa Barat 46196<br>
+            <abbr title="Telepon">Tel:</abbr> (0265) 123456
+          </address>
+          <a href="https://www.google.com/maps/search/?api=1&query=SMKN+4+Tasikmalaya"
+              target="_blank" rel="noopener"
+              class="btn btn-sm btn-outline-light">
+            Lihat di Google Maps
+          </a>
+        </div>
+  
+        <!-- Peta Google Maps -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Lokasi Kami</h5>
+          <div class="ratio ratio-4x3">
+            <iframe
+              src="https://www.google.com/maps?q=SMKN%204%20Tasikmalaya&output=embed"
+              style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+  
+        <!-- SNS (Social Media) -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Ikuti Kami</h5>
+          <ul class="list-unstyled d-flex gap-3">
+            <li><a href="https://facebook.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-facebook fs-4"></i>
+            </a></li>
+            <li><a href="https://instagram.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-instagram fs-4"></i>
+            </a></li>
+            <li><a href="https://twitter.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-twitter fs-4"></i>
+            </a></li>
+            <li><a href="https://youtube.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-youtube fs-4"></i>
+            </a></li>
+          </ul>
+        </div>
+  
+        <!-- Link Eksternal -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Tautan Eksternal</h5>
+          <ul class="list-unstyled">
+            <li><a href="https://smkn4-tsm.sch.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Website Resmi</a></li>
+            <li><a href="https://www.kemdikbud.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Kemdikbud</a></li>
+            <li><a href="https://disdik.jabarprov.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Disdik Jawa Barat</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light">
+  
+      <!-- Copyright -->
+      <div class="text-center">
+        <small>&copy; 2025 All rights reserved. Rasyaaca.</small>
+      </div>
+    </div>
+  </footer>
+  
+  <!--ikon SNS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  
+  <!--TUTUP-->
+
+    </div>
+</body>
+
+</html>

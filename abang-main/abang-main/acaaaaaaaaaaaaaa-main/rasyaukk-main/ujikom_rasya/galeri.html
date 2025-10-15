@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./vendor/bs/bs.min.css">
+  <title>Website Resmi SMKN 4 Tasikmalaya</title>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+
+        <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary my-4 shadow-lg rounded-3"
+     style="border: 1px solid #2F4F4F; border-bottom: 4px solid #2F4F4F;">
+  <div class="container">
+    <img src="https://upload.wikimedia.org/wikipedia/id/9/9e/Logo_SMK_Negeri_4_Tasikmalaya.png" 
+          alt="logo" 
+          width="30" 
+          height="30" 
+          class="d-inline-block align-text-top">
+    <a class="navbar-brand ms-2 fw-bold" href="#">SMKN 4 Tasikmalaya</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-animate">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profil.html">Profil Sekolah</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ekskul.html">Ekstrakurikuler</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="galeri.html">Galeri</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="berita.html">Berita</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ANIMASI CSS -->
+<style>
+/* Tampilan umum navbar */
+.navbar {
+  background-color: #F9FAFB !important; /* warna dasar lembut */
+}
+
+/* Teks navbar */
+.navbar .nav-link {
+  position: relative;
+  color: #333;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.4s ease, transform 0.3s ease;
+}
+
+/* Warna hover kalem: keemasan lembut */
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #E0C97F !important; /* warna emas pastel lembut */
+  transform: translateY(-2px);
+}
+
+/* Garis bawah lembut */
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #E0C97F;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Animasi muncul */
+.nav-animate .nav-item {
+  animation: fadeSlide 0.6s ease both;
+}
+.nav-animate .nav-item:nth-child(1) { animation-delay: 0.1s; }
+.nav-animate .nav-item:nth-child(2) { animation-delay: 0.2s; }
+.nav-animate .nav-item:nth-child(3) { animation-delay: 0.3s; }
+.nav-animate .nav-item:nth-child(4) { animation-delay: 0.4s; }
+.nav-animate .nav-item:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+<!-- TUTUP ANIMASI CSS -->
+
+</nav> 
+  <!-- SECTION GALERI-->
+<div class="container my-5">
+  <h2 class="text-center mb-4 fw-bold">Galeri</h2>
+  
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri4.n3LONpmG.png" class="card-img-top" alt="Galeri 1">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri1.CK4XGipI.png" class="card-img-top" alt="Galeri 2">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls2.CmrH-vUm.png" class="card-img-top" alt="Galeri 3">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri2.Dr4W2jiX.png" class="card-img-top" alt="Galeri 4">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls3.0JPABGZy.png" class="card-img-top" alt="Galeri 5">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls5.iNSKAfZF.png" class="card-img-top" alt="Galeri 6">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri6.BZtxtdzV.png" class="card-img-top" alt="Galeri 7">
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm">
+        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri3.CGkDK8sb.png" class="card-img-top" alt="Galeri 8">
+      </div>
+    </div>
+  </div>
+</div>
+<!-- TUTUP SECTION-->
+
+      <!--Footer-->
+    <footer class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+  
+      <!-- Alamat Sekolah -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Alamat Sekolah</h5>
+          <address class="mb-2">
+            SMK Negeri 4 Tasikmalaya<br>
+            Jl. Depok, Sukamenak,<br>
+            Purbaratu, Kota Tasikmalaya,<br>
+            Jawa Barat 46196<br>
+            <abbr title="Telepon">Tel:</abbr> (0265) 123456
+          </address>
+          <a href="https://www.google.com/maps/search/?api=1&query=SMKN+4+Tasikmalaya"
+              target="_blank" rel="noopener"
+              class="btn btn-sm btn-outline-light">
+            Lihat di Google Maps
+          </a>
+        </div>
+  
+        <!-- Peta Google Maps -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Lokasi Kami</h5>
+          <div class="ratio ratio-4x3">
+            <iframe
+              src="https://www.google.com/maps?q=SMKN%204%20Tasikmalaya&output=embed"
+              style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+  
+        <!-- SNS (Social Media) -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Ikuti Kami</h5>
+          <ul class="list-unstyled d-flex gap-3">
+            <li><a href="https://facebook.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-facebook fs-4"></i>
+            </a></li>
+            <li><a href="https://instagram.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-instagram fs-4"></i>
+            </a></li>
+            <li><a href="https://twitter.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-twitter fs-4"></i>
+            </a></li>
+            <li><a href="https://youtube.com/" target="_blank" rel="noopener" class="text-light">
+              <i class="bi bi-youtube fs-4"></i>
+            </a></li>
+          </ul>
+        </div>
+  
+        <!-- Link Eksternal -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold">Tautan Eksternal</h5>
+          <ul class="list-unstyled">
+            <li><a href="https://smkn4-tsm.sch.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Website Resmi</a></li>
+            <li><a href="https://www.kemdikbud.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Kemdikbud</a></li>
+            <li><a href="https://disdik.jabarprov.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Disdik Jawa Barat</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light">
+  
+      <!-- Copyright -->
+      <div class="text-center">
+        <small>&copy; 2025 All rights reserved. Rasyaaca.</small>
+      </div>
+    </div>
+  </footer>
+  
+  <!--ikon SNS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  
+  <!--TUTUP-->
+      </div>
+    </div>
+  </div>
+</body>
+</html>

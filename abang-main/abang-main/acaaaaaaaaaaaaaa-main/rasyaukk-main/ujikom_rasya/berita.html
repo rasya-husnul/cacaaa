@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./vendor/bs/bs.min.css">
+  <title>Website Resmi SMKN 4 Tasikmalaya</title>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+
+        <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary my-4 shadow-lg rounded-3"
+     style="border: 1px solid #2F4F4F; border-bottom: 4px solid #2F4F4F;">
+  <div class="container">
+    <img src="https://upload.wikimedia.org/wikipedia/id/9/9e/Logo_SMK_Negeri_4_Tasikmalaya.png" 
+          alt="logo" 
+          width="30" 
+          height="30" 
+          class="d-inline-block align-text-top">
+    <a class="navbar-brand ms-2 fw-bold" href="#">SMKN 4 Tasikmalaya</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-animate">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Beranda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profil.html">Profil Sekolah</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ekskul.html">Ekstrakurikuler</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="galeri.html">Galeri</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="berita.html">Berita</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ANIMASI CSS -->
+<style>
+/* Tampilan umum navbar */
+.navbar {
+  background-color: #F9FAFB !important; /* warna dasar lembut */
+}
+
+/* Teks navbar */
+.navbar .nav-link {
+  position: relative;
+  color: #333;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.4s ease, transform 0.3s ease;
+}
+
+/* Warna hover kalem: keemasan lembut */
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #E0C97F !important; /* warna emas pastel lembut */
+  transform: translateY(-2px);
+}
+
+/* Garis bawah lembut */
+.navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #E0C97F;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Animasi muncul */
+.nav-animate .nav-item {
+  animation: fadeSlide 0.6s ease both;
+}
+.nav-animate .nav-item:nth-child(1) { animation-delay: 0.1s; }
+.nav-animate .nav-item:nth-child(2) { animation-delay: 0.2s; }
+.nav-animate .nav-item:nth-child(3) { animation-delay: 0.3s; }
+.nav-animate .nav-item:nth-child(4) { animation-delay: 0.4s; }
+.nav-animate .nav-item:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+<!-- TUTUP ANIMASI CSS -->
+
+
+<!-- SECTION BERITA -->
+<div class="row my-5">
+  <div class="col-12 text-center mb-4">
+    <h2>Berita</h2>
+  </div>
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-4 mb-4">
+      <div class="card berita-card" data-bs-toggle="modal" data-bs-target="#berita1">
+        <div class="card-header p-0">
+          <img width="100%" src="https://assets.radartasik.id/main/2025/01/SMKn-4-tasikmalaya.webp" alt="">
+        </div>
+        <div class="card-body">
+          SMKN 4 Tasikmalaya Terapkan Aturan Ketat Terhadap Kendaraan Bermotor
+        </div>
+        <div class="card-footer text-center">
+          <a href="https://radartasik.id/2025/01/02/smkn-4-tasikmalaya-terapkan-aturan-ketat-terhadap-kendaraan-bermotor/" 
+              target="_blank" class="btn btn-success btn-sm">Baca selengkapnya</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-4 mb-4">
+      <div class="card berita-card" data-bs-toggle="modal" data-bs-target="#berita2">
+        <div class="card-header p-0">
+          <img width="100%" src="https://assets.pikiran-rakyat.com/crop/161x67:1054x615/1200x675/photo/2024/05/20/3164864054.jpeg" alt="">
+        </div>
+        <div class="card-body">
+          Honda Resmikan Safety Riding Lab di SMKN 4 Tasikmalaya
+        </div>
+        <div class="card-footer text-center">
+          <a href="https://www.pikiran-rakyat.com/otomotif/pr-018109177/honda-resmikan-safety-riding-lab-di-smkn-4-tasikmalaya-ciptakan-bibit-keselamatan-di-jawa-barat?page=all" 
+              target="_blank" class="btn btn-success btn-sm">Baca selengkapnya</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-4 mb-4">
+      <div class="card berita-card" data-bs-toggle="modal" data-bs-target="#berita3">
+        <div class="card-header p-0">
+          <img width="100%" src="https://img.inews.co.id/media/600/files/networks/2024/10/07/e5a0d_penyuluhan.jpg" alt="">
+        </div>
+        <div class="card-body">
+          Polsek Cibeureum Sosialisasikan Larangan Knalpot Brong di SMKN 4 Kota Tasikmalaya
+        </div>
+        <div class="card-footer text-center">
+          <a href="https://newstasikmalaya.com/tag/smkn-4-kota-tasikmalaya" 
+              target="_blank" class="btn btn-success btn-sm">Baca selengkapnya</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- TUTUP SECTION BERITA -->
+
+<!-- Modal Berita 1 -->
+<div class="modal fade" id="berita1" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">SMKN 4 Tasikmalaya Terapkan Aturan Ketat</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://assets.radartasik.id/main/2025/01/SMKn-4-tasikmalaya.webp" class="img-fluid rounded mb-3" alt="">
+        <p>SMKN 4 Tasikmalaya menerapkan aturan ketat terhadap kendaraan bermotor siswa. <br>
+        <a href="https://radartasik.id/2025/01/02/smkn-4-tasikmalaya-terapkan-aturan-ketat-terhadap-kendaraan-bermotor/" target="_blank">Baca selengkapnya</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Berita 2 -->
+<div class="modal fade" id="berita2" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Honda Resmikan Safety Riding Lab</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://assets.pikiran-rakyat.com/crop/161x67:1054x615/1200x675/photo/2024/05/20/3164864054.jpeg" class="img-fluid rounded mb-3" alt="">
+        <p>Honda meresmikan Safety Riding Lab di SMKN 4 Tasikmalaya sebagai bentuk kepedulian keselamatan berkendara. <br>
+        <a href="https://www.pikiran-rakyat.com/otomotif/pr-018109177/honda-resmikan-safety-riding-lab-di-smkn-4-tasikmalaya-ciptakan-bibit-keselamatan-di-jawa-barat?page=all" target="_blank">Baca selengkapnya</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Berita 3 -->
+<div class="modal fade" id="berita3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Polsek Cibeureum Sosialisasi</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://img.inews.co.id/media/600/files/networks/2024/10/07/e5a0d_penyuluhan.jpg" class="img-fluid rounded mb-3" alt="">
+        <p>Polsek Cibeureum menyosialisasikan larangan knalpot brong dan geng motor di SMKN 4 Kota Tasikmalaya. <br>
+        <a href="https://newstasikmalaya.com/tag/smkn-4-kota-tasikmalaya" target="_blank">Baca selengkapnya</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .berita-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .berita-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  }
+</style>
+<!-- TUTUP MODAL BERITA -->
+
+<!-- ====== Footer SMKN 4 Tasikmalaya ====== -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Alamat Sekolah -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Alamat Sekolah</h5>
+        <address class="mb-2">
+          SMK Negeri 4 Tasikmalaya<br>
+          Jl. Depok, Sukamenak,<br>
+          Purbaratu, Kota Tasikmalaya,<br>
+          Jawa Barat 46196<br>
+          <abbr title="Telepon">Tel:</abbr> (0265) 123456
+        </address>
+        <a href="https://www.google.com/maps/search/?api=1&query=SMKN+4+Tasikmalaya"
+           target="_blank" rel="noopener"
+           class="btn btn-sm btn-outline-light">
+          Lihat di Google Maps
+        </a>
+      </div>
+
+      <!-- Peta Google Maps -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Lokasi Kami</h5>
+        <div class="ratio ratio-4x3">
+          <iframe
+            src="https://www.google.com/maps?q=SMKN%204%20Tasikmalaya&output=embed"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- SNS (Social Media) -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Ikuti Kami</h5>
+        <ul class="list-unstyled d-flex gap-3">
+          <li><a href="https://facebook.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-facebook fs-4"></i>
+          </a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-instagram fs-4"></i>
+          </a></li>
+          <li><a href="https://twitter.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-twitter fs-4"></i>
+          </a></li>
+          <li><a href="https://youtube.com/" target="_blank" rel="noopener" class="text-light">
+            <i class="bi bi-youtube fs-4"></i>
+          </a></li>
+        </ul>
+      </div>
+
+      <!-- Link Eksternal -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">Tautan Eksternal</h5>
+        <ul class="list-unstyled">
+          <li><a href="https://smkn4-tsm.sch.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Website Resmi</a></li>
+          <li><a href="https://www.kemdikbud.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Kemdikbud</a></li>
+          <li><a href="https://disdik.jabarprov.go.id" target="_blank" rel="noopener" class="text-light text-decoration-none">Disdik Jawa Barat</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Copyright -->
+    <div class="text-center">
+      <small>&copy; 2025 SMKN 4 Tasikmalaya. Rasyaaca.</small>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons untuk ikon SNS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+              </div>
+
+                </h2>
+            </div>
+          </div>
+    </div>
+</body>
+</html>
+</body>
+</html>
